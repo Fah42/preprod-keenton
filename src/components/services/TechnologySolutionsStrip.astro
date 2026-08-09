@@ -2,13 +2,17 @@
 import OptimizedImage from '../ui/OptimizedImage.astro';
 import MethodologiesDivider from './MethodologiesDivider.astro';
 import threeCxLogo from '../../assets/images/technologies/3cx.png';
+import cloudStorageLogo from '../../assets/images/technologies/cloud-storage.png';
+import fileServerLogo from '../../assets/images/technologies/file-server.png';
 import hyperVLogo from '../../assets/images/technologies/microsoft-hyper-v.png';
 import teamsPhoneLogo from '../../assets/images/technologies/microsoft-teams-phone.png';
 import magentoLogo from '../../assets/images/technologies/magento.png';
+import nasLogo from '../../assets/images/technologies/storage-nas.png';
 import nutanixLogo from '../../assets/images/technologies/nutanix.svg';
 import proxmoxLogo from '../../assets/images/technologies/proxmox-ve.svg';
 import vmwareLogo from '../../assets/images/technologies/vmware.svg';
 import woocommerceLogo from '../../assets/images/technologies/woocommerce.png';
+import sanLogo from '../../assets/images/technologies/storage-san.png';
 import {
 	siArgo,
 	siAstro,
@@ -27,6 +31,30 @@ const {
 } = Astro.props;
 
 const solutionLogos = {
+	'file-server': {
+		src: fileServerLogo,
+		className: 'h-16 w-16',
+		width: 80,
+		keepColor: true,
+	},
+	nas: {
+		src: nasLogo,
+		className: 'h-16 w-16',
+		width: 80,
+		keepColor: true,
+	},
+	'cloud-storage': {
+		src: cloudStorageLogo,
+		className: 'h-16 w-16',
+		width: 80,
+		keepColor: true,
+	},
+	san: {
+		src: sanLogo,
+		className: 'h-16 w-16',
+		width: 80,
+		keepColor: true,
+	},
 	'3cx': {
 		src: threeCxLogo,
 		className: 'h-14 w-28',
@@ -120,10 +148,12 @@ const headingId = `technology-solutions-${title
 					]}>
 						{logo && (
 							<div class:list={['relative flex w-36 shrink-0 items-center justify-center', compactColumns && 'xl:h-16 xl:w-full']} aria-hidden="true">
-								<span
-									class:list={[logo.className, 'absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[color-mix(in_srgb,var(--cat-accent)_65%,white)] opacity-100 transition-opacity duration-200 group-hover:opacity-0 motion-reduce:transition-none']}
-									style={`mask-image: url("${logo.src.src}"); -webkit-mask-image: url("${logo.src.src}"); mask-position: center; -webkit-mask-position: center; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; mask-size: contain; -webkit-mask-size: contain;`}
-								></span>
+								{!logo.keepColor && (
+									<span
+										class:list={[logo.className, 'absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[color-mix(in_srgb,var(--cat-accent)_65%,white)] opacity-100 transition-opacity duration-200 group-hover:opacity-0 motion-reduce:transition-none']}
+										style={`mask-image: url("${logo.src.src}"); -webkit-mask-image: url("${logo.src.src}"); mask-position: center; -webkit-mask-position: center; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; mask-size: contain; -webkit-mask-size: contain;`}
+									></span>
+								)}
 								{logo.isSvg ? (
 									<img
 										src={logo.src.src}
@@ -147,7 +177,8 @@ const headingId = `technology-solutions-${title
 										loading="lazy"
 										class:list={[
 											logo.className,
-											'object-contain opacity-0 transition-opacity duration-200 group-hover:opacity-100 motion-reduce:transition-none',
+											'object-contain',
+											!logo.keepColor && 'opacity-0 transition-opacity duration-200 group-hover:opacity-100 motion-reduce:transition-none',
 										]}
 									/>
 								)}
