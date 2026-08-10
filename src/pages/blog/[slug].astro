@@ -29,6 +29,15 @@ const relatedPosts = (await getCollection('blog', ({ data }) => !data.draft && d
   title={`${post.data.seoTitle ?? post.data.title} | Keenton`}
   description={post.data.seoDescription ?? post.data.description}
   ogImage={post.data.image}
+  article={{
+    headline: post.data.title,
+    datePublished: post.data.date,
+    dateModified: post.data.updatedDate ?? post.data.date,
+    author: post.data.author,
+    section: post.data.category,
+    tags: post.data.tags,
+    image: Boolean(post.data.image),
+  }}
 >
   {/* data-pagefind-body : seules les pages portant cet attribut sont indexees
       par Pagefind (etape `pagefind --site dist` de npm run build), donc la

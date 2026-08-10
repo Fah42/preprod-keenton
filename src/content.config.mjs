@@ -10,6 +10,7 @@ const blog = defineCollection({
     seoTitle: z.string().optional(),
     seoDescription: z.string().optional(),
     date: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
     author: z.string().default('Keenton'),
     category: z.string(),
     expertise: z.enum([

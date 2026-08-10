@@ -132,7 +132,7 @@
       "eyebrow": "Téléphonie & communications unifiées",
 	  "title": "Une téléphonie qui s'adapte à votre façon de travailler.",
 	  "body": "Votre téléphonie ne doit plus être un frein à votre organisation. Bureau, télétravail, mobilité, plusieurs sites ou collaboration avec Microsoft Teams : nous déployons des solutions de téléphonie IP adaptées à votre activité, simples à utiliser et conçues pour évoluer avec votre entreprise.",
-	  "layout": "nine",
+	  "itemsDisplay": "checklist",
 	  "technologyTitle": "Nos solutions de référence",
 	  "technologyDescription": "Deux solutions de téléphonie professionnelles, déployées selon vos usages, vos outils et votre mode de fonctionnement.",
 	  "technologyDisplay": "tiles",
@@ -144,56 +144,42 @@
       "items": [
 		{
 		  "title": "Restez joignable partout",
-		  "text": "Votre numéro professionnel vous suit au bureau, en télétravail ou en déplacement.",
-		  "help": "Passez et recevez vos appels depuis un téléphone IP, un ordinateur, un navigateur web ou votre smartphone, tout en conservant votre numéro professionnel.",
+		  "text": "Au bureau, en télétravail ou en déplacement, passez et recevez vos appels professionnels depuis votre téléphone, votre ordinateur ou votre smartphone.",
 		  "icon": "smartphone"
 		},
 		{
 		  "title": "Ne manquez plus d'appels",
-		  "text": "Chaque appel trouve le bon interlocuteur, même en cas d'absence.",
-		  "help": "Standards automatiques, files d'attente, groupes d'appels, transferts intelligents et messagerie vocale permettent d'améliorer l'accueil téléphonique et de limiter les appels perdus.",
+		  "text": "Groupes d'appels, files d'attente et règles de transfert permettent de diriger les appels vers les bonnes personnes et de limiter les appels sans réponse.",
 		  "icon": "phone"
 		},
 		{
-		  "title": "Travaillez en équipe",
-		  "text": "Transférez un appel, voyez qui est disponible et collaborez plus facilement.",
-		  "help": "Statut de présence, transfert assisté, appels de groupe, conférences audio ou vidéo et intégration avec Microsoft Teams facilitent les échanges entre collaborateurs.",
-		  "icon": "users"
-		},
-		{
-		  "title": "Plusieurs sites, une seule téléphonie",
-		  "text": "Tous vos bureaux fonctionnent comme une seule entreprise.",
-		  "help": "Reliez plusieurs agences ou établissements avec une téléphonie unifiée, des numéros internes communs et une gestion centralisée des appels.",
-		  "icon": "building"
-		},
-		{
-		  "title": "Télétravail sans contrainte",
-		  "text": "Le télétravail devient une extension naturelle du bureau.",
-		  "help": "Vos collaborateurs retrouvent leur ligne professionnelle, leurs transferts et leurs fonctionnalités habituelles depuis chez eux, sans manipulation complexe.",
-		  "icon": "globe"
-		},
-		{
-		  "title": "Une téléphonie qui grandit avec vous",
-		  "text": "Ajoutez facilement des utilisateurs et de nouveaux usages.",
-		  "help": "Nouveaux collaborateurs, nouveaux locaux ou évolution de votre organisation : votre solution s'adapte sans remplacer toute votre infrastructure.",
-		  "icon": "chart"
-		},
-		{
 		  "title": "Un accueil téléphonique professionnel",
-		  "text": "Donnez une image plus professionnelle dès le premier appel.",
-		  "help": "Messages d'accueil, standard automatique, musique d'attente, horaires d'ouverture et routage intelligent offrent une meilleure expérience à vos clients.",
+		  "text": "Messages d'accueil, horaires, standard automatique et musique d'attente vous permettent d'organiser le parcours de vos correspondants et de les orienter vers le bon service.",
 		  "icon": "microphone"
 		},
 		{
-		  "title": "Gardez la maîtrise de vos appels",
-		  "text": "Mesurez l'activité de votre accueil téléphonique.",
-		  "help": "Statistiques, temps d'attente, appels manqués, niveau de service et tableaux de bord permettent d'identifier les axes d'amélioration.",
+		  "title": "Plusieurs sites, une seule téléphonie",
+		  "text": "Réunissez vos bureaux, agences ou établissements au sein d'une même solution et facilitez les appels et transferts entre vos différentes équipes.",
+		  "icon": "building"
+		},
+		{
+		  "title": "Communiquez et collaborez simplement",
+		  "text": "Appels, messagerie, présence et visioconférence peuvent être réunis dans un même environnement pour simplifier les échanges entre vos collaborateurs.",
+		  "icon": "users"
+		},
+		{
+		  "title": "Suivez votre activité téléphonique",
+		  "text": "Visualisez les appels reçus, manqués, les temps d'attente et l'activité de vos équipes grâce aux statistiques et tableaux de bord disponibles.",
 		  "icon": "chart"
 		},
 		{
-		  "title": "Changez sans changer vos habitudes",
-		  "text": "Conservez vos numéros et modernisez votre téléphonie.",
-		  "help": "Nous assurons la migration de votre installation existante, la portabilité de vos numéros et la mise en service de votre nouvelle solution sans interruption d'activité.",
+		  "title": "Faites évoluer votre téléphonie",
+		  "text": "Ajoutez de nouveaux collaborateurs, numéros, groupes d'appels ou sites au fil de vos besoins sans remettre en cause toute votre installation.",
+		  "icon": "chart"
+		},
+		{
+		  "title": "Modernisez votre téléphonie sans perdre vos numéros",
+		  "text": "Nous assurons la migration de votre téléphonie existante et la portabilité de vos numéros pour vous permettre d'adopter une solution moderne tout en conservant vos coordonnées habituelles.",
 		  "icon": "refresh"
 		}
       ]
