@@ -152,6 +152,7 @@ const infogeranceSections = sections.map((section, index) => {
 		block: {
 			...section,
 			showIllustration: layout.showIllustration,
+			showCloudProviders: section.eyebrow === 'Infogérance Cloud Public',
 			...(layout.showIllustration && !section.image ? { illustrationIcon: illustrationIconFor(section) } : {}),
 		},
 		reverse: layout.reverse,

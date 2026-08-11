@@ -34,9 +34,15 @@ const {
 	{type === 'checklist' && <ChecklistBlock {...block} />}
 	{type === 'mosaic' && <MosaicGrid {...block} reverse={reverse} />}
 	{type === 'split' && (
-		<AlternatingFeature {...block} reverse={reverse}>
+		<AlternatingFeature {...block} reverse={reverse} itemsDividerIntegrated={showOperatingSystems || showCloudProviders}>
 			<Fragment slot="before-points">
-				{showCloudProviders && <CloudProvidersStrip />}
+				{showCloudProviders && (
+					<CloudProvidersStrip
+						title={block.cloudProvidersTitle}
+						description={block.cloudProvidersDescription}
+						showMethodologiesDivider={!block.items?.length}
+					/>
+				)}
 				{showOperatingSystems && <OperatingSystemsStrip />}
 			</Fragment>
 		</AlternatingFeature>

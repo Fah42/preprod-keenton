@@ -16,6 +16,12 @@ const providers = [
 	{ name: 'Amazon Web Services', icon: siAmazonwebservices, color: '#232F3E' },
 	{ name: 'Google Cloud', image: googleCloudLogo },
 ];
+
+const {
+	title = 'Clouds maîtrisés',
+	description = 'Les principaux hyperscalers français et internationaux, maîtrisés par nos équipes.',
+	showMethodologiesDivider = true,
+} = Astro.props;
 ---
 
 <aside class="mt-10 md:mt-12" aria-labelledby="cloud-providers-title">
@@ -23,13 +29,11 @@ const providers = [
 		<div class="flex items-center gap-4">
 			<span class="h-px flex-1 bg-linear-to-r from-transparent to-[color-mix(in_srgb,var(--cat-accent)_45%,transparent)]" aria-hidden="true"></span>
 			<h2 id="cloud-providers-title" class="font-mono text-xs font-medium uppercase tracking-[0.2em] text-[var(--cat-accent)]">
-				Clouds maîtrisés
+				{title}
 			</h2>
 			<span class="h-px flex-1 bg-linear-to-l from-transparent to-[color-mix(in_srgb,var(--cat-accent)_45%,transparent)]" aria-hidden="true"></span>
 		</div>
-		<p class="mx-auto mt-3 max-w-2xl text-sm text-ink-secondary">
-			Les principaux hyperscalers français et internationaux, maîtrisés par nos équipes.
-		</p>
+		{description && <p class="mx-auto mt-3 max-w-2xl text-sm text-ink-secondary">{description}</p>}
 	</header>
 
 	<ul class="-mx-6 mt-6 flex snap-x gap-3 overflow-x-auto px-6 pb-1 lg:mx-0 lg:grid lg:grid-cols-5 lg:overflow-visible lg:px-0 lg:pb-0" aria-label="Fournisseurs de cloud maîtrisés">
@@ -76,5 +80,5 @@ const providers = [
 			))
 		}
 	</ul>
-	<MethodologiesDivider />
+	{showMethodologiesDivider && <MethodologiesDivider />}
 </aside>

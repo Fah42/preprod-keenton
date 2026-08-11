@@ -41,8 +41,8 @@
     {
       "type": "split",
       "eyebrow": "Infogérance Poste",
-      "title": "Des environnements de travail homogènes et accompagnés",
-      "body": "Chaque collaborateur doit pouvoir travailler avec un poste adapté, protégé et maintenu. Nous prenons en charge les environnements Windows, macOS et Linux, ainsi que les applications qui structurent le quotidien des équipes.",
+      "title": "Vos postes maîtrisés, du déploiement au renouvellement",
+      "body": "Nous prenons en charge l’ensemble du cycle de vie des postes de vos collaborateurs : préparation, assistance, maintenance, sécurité et renouvellement. Votre parc reste homogène, maîtrisé et adapté aux besoins de vos équipes.",
       "technologyTitle": "Outils de support et de gestion des services",
       "technologies": [
         { "name": "Jira Service Management", "role": "Gestion des demandes et des services", "icon": "jira-service-management" },
@@ -54,14 +54,37 @@
         "alt": "Cycle d'infogérance d'un poste de travail, de l'accueil de l'utilisateur jusqu'au recyclage du matériel"
       },
       "icon": "monitor",
-      "variant": "list",
-      "points": [
-        "Préparer et maintenir les postes Windows, macOS et Linux selon les besoins de chaque équipe.",
-        "Installer, mettre à jour et dépanner les applications de collaboration, de création ou de production métier.",
-        "Accompagner les utilisateurs à distance avec une prise en charge claire des demandes et incidents.",
-        "Gérer les correctifs, la protection et les paramètres nécessaires à des postes de travail cohérents.",
-        "Suivre le cycle de vie du matériel, de la préparation d'un nouveau poste jusqu'à son remplacement.",
-        "Prévoir des interventions sur site pour les opérations qui demandent une présence auprès des équipes."
+      "items": [
+        {
+          "title": "Support & incidents du quotidien",
+          "text": "Problème logiciel, périphérique qui ne fonctionne plus, poste ralenti ou difficulté de configuration : nous prenons en charge les incidents rencontrés quotidiennement par vos collaborateurs.",
+          "icon": "monitor"
+        },
+        {
+          "title": "Onboarding & Offboarding",
+          "text": "Nous préparons l’arrivée et le départ de vos collaborateurs : configuration du poste, applications, accès et paramètres nécessaires pour intégrer ou restituer rapidement leur environnement de travail.",
+          "icon": "users"
+        },
+        {
+          "title": "Déploiement & gestion à grande échelle",
+          "text": "Nous industrialisons la configuration, le déploiement et la maintenance de vos postes afin de conserver un parc homogène, qu’il compte quelques dizaines ou plusieurs centaines d’équipements.",
+          "icon": "package"
+        },
+        {
+          "title": "Sécurité des postes",
+          "text": "Antivirus, EDR, correctifs et politiques de sécurité : nous déployons et maintenons les protections nécessaires pour réduire l’exposition des postes de travail aux menaces.",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Gestion & suivi du parc",
+          "text": "Nous maintenons une vision claire de vos équipements, de leur configuration et de leur cycle de vie afin de connaître l’état du parc et d’anticiper les besoins.",
+          "icon": "chart"
+        },
+        {
+          "title": "Renouvellement & maîtrise des budgets",
+          "text": "Nous identifions les équipements à renouveler et planifions leur remplacement selon leur ancienneté, leur état, vos priorités et les budgets disponibles.",
+          "icon": "refresh"
+        }
       ]
     },
     {
@@ -87,17 +110,52 @@
     {
       "type": "split",
       "eyebrow": "Infogérance Cloud Public",
-      "title": "Des environnements cloud suivis avec la même exigence",
-      "body": "Le cloud public doit rester lisible, sécurisé et maîtrisé. Nous accompagnons l'exploitation de vos environnements afin de conserver une vision claire des accès, des consommations et des services qui soutiennent votre activité.",
+      "title": "Gardez la maîtrise de vos environnements Cloud",
+      "body": "Nous assurons le suivi et l’exploitation de vos environnements Cloud public tout en vous laissant la maîtrise de vos comptes, de vos données et de vos choix technologiques. Gouvernance, sécurité, disponibilité et coûts sont suivis pour conserver un environnement lisible et maîtrisé dans la durée.",
+      "cloudProvidersTitle": "Clouds publics maîtrisés",
+      "cloudProvidersDescription": "OVHcloud, Scaleway, Microsoft Azure, Amazon Web Services et Google Cloud.",
       "icon": "cloud",
-      "variant": "list",
-      "points": [
-        "Conserver la propriété de vos comptes, abonnements et données tout au long de l'accompagnement.",
-        "Revoir les identités et les droits pour qu'ils correspondent aux rôles et aux usages réels.",
-        "Suivre les services en production afin d'identifier les alertes et les écarts de disponibilité utiles.",
-        "Documenter l'organisation des ressources pour faciliter les évolutions et les échanges avec vos équipes.",
-        "Analyser les consommations pour mieux comprendre les coûts et anticiper les évolutions nécessaires.",
-        "Appliquer les mêmes principes de supervision, de sauvegarde et de sécurité qu'aux environnements internes."
+      "items": [
+        {
+          "title": "Gouvernance & propriété",
+          "text": "Vous conservez la maîtrise de vos comptes, abonnements, ressources et données tout au long de l’accompagnement.",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Identités & accès",
+          "text": "Nous administrons les rôles et permissions pour maintenir des accès cohérents avec les responsabilités de chacun.",
+          "icon": "users"
+        },
+        {
+          "title": "Supervision & incidents",
+          "text": "Nous suivons les ressources et services en production afin de détecter les alertes, anomalies et incidents.",
+          "icon": "bell"
+        },
+        {
+          "title": "Sécurité & sauvegarde",
+          "text": "Nous appliquons et maintenons les mécanismes nécessaires à la protection des environnements, des services et des données.",
+          "icon": "shield"
+        },
+        {
+          "title": "Provisionnement & évolution",
+          "text": "Nous créons de nouvelles ressources et faisons évoluer l’architecture à mesure que vos usages et vos besoins progressent.",
+          "icon": "package"
+        },
+        {
+          "title": "Performance & capacité",
+          "text": "Nous suivons les ressources consommées et adaptons leur dimensionnement lorsque les performances ou les volumes l’exigent.",
+          "icon": "chart"
+        },
+        {
+          "title": "Coûts & consommations",
+          "text": "Nous analysons les dépenses Cloud afin d’identifier les dérives, comprendre leur origine et rechercher les optimisations pertinentes.",
+          "icon": "coin"
+        },
+        {
+          "title": "Organisation & documentation",
+          "text": "Nous structurons et documentons l’environnement pour conserver une infrastructure lisible et faciliter son administration dans la durée.",
+          "icon": "clipboard"
+        }
       ]
     }
   ]

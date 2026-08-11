@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 
 // Collection blog : schema aligne sur le frontmatter defini dans CLAUDE.md
 const blog = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  loader: glob({ pattern: '**/*.mdx', base: './src/content/blog' }),
   schema: ({ image }) => z.object({
     title: z.string(),
     description: z.string(),
@@ -117,6 +117,8 @@ const services = defineCollection({
         technologyDescription: z.string().optional(),
         technologyDisplay: z.enum(['inline', 'tiles']).default('inline'),
         technologyPlacement: z.enum(['before', 'after']).default('after'),
+        cloudProvidersTitle: z.string().optional(),
+        cloudProvidersDescription: z.string().optional(),
         technologies: z.array(z.object({
           name: z.string(),
           role: z.string(),
