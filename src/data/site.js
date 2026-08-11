@@ -1,17 +1,3 @@
-// Donnees globales du site : identite, navigation, expertises.
-// Separe de la presentation pour permettre une edition CMS future.
-//
-// `expertises` est la source unique de verite : le menu deroulant, le footer,
-// la grille de la page d'accueil ("Nos piliers d'expertise"), l'etape 1 du
-// configurateur (/configurateur) et la route /expertises/[slug] en derivent
-// tous. `accentColor` est la teinte propre a chaque categorie (palette
-// officielle KEENTON validee par Jeremy le 2026-07-09, cf. CLAUDE.md) --
-// chaque categorie a sa propre teinte, DIFFERENTE du bleu de marque
-// #29aae3. Le chrome global du site (header/footer/CTA) reste toujours sur
-// le bleu de marque unique #29aae3, seule la page de chaque categorie
-// utilise sa propre teinte via la CSS custom property --cat-accent, et le
-// menu deroulant au survol via --item-accent. `shortLabel` est le diminutif
-// utilise par les boutons de filtre du blog (/blog).
 
 export const site = {
   name: 'Keenton',

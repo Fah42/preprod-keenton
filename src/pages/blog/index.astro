@@ -14,9 +14,6 @@ const featured = posts.find((post) => post.data.featured) ?? posts[0];
 const remaining = posts.filter((post) => post.id !== featured?.id);
 const featuredExpertise = featured ? getExpertiseForPost(featured) : null;
 
-// Boutons de filtre par expertise : sobres par defaut, teinte de la categorie
-// au survol et a l'etat presse via --item-accent (classes litterales
-// uniquement, cf. CLAUDE.md). Le bouton "Tous" reste sur le bleu de marque.
 const filterButtonClass =
   'rounded-full border border-line bg-surface px-4 py-1.5 text-sm font-medium text-ink-secondary transition-colors duration-200 hover:border-[var(--item-accent)] hover:text-[var(--item-accent)] aria-pressed:border-[var(--item-accent)] aria-pressed:bg-[color-mix(in_srgb,var(--item-accent)_8%,white)] aria-pressed:text-[var(--item-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--item-accent)]';
 ---
@@ -92,9 +89,6 @@ const filterButtonClass =
 </BaseLayout>
 
 <script>
-  // Filtrage cote client des cartes rendues au build (pas d'ile Vue : simple
-  // toggle d'attribut hidden). Filtre refletable dans l'URL (?expertise=slug)
-  // pour permettre les liens partageables, comme le configurateur.
   function initializeBlogFilters() {
     const root = document.querySelector<HTMLElement>('[data-blog-filter-root]:not([data-filter-ready])');
     if (!root) return;

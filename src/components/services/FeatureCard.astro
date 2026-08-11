@@ -1,6 +1,4 @@
 ---
-// Pilier d'une page service : icone + titre + description, puis liste de
-// points forts en pastilles sombres (cf. maquette objectif.png).
 import Icon from '../ui/Icon.astro';
 
 const { icon, title, text, features = [] } = Astro.props;
@@ -14,9 +12,7 @@ const { icon, title, text, features = [] } = Astro.props;
 			<p class="mt-2 text-base leading-relaxed text-ink-secondary">{text}</p>
 		</div>
 	</div>
-	<!-- mt-auto ancre les boutons en bas de la carte : comme chaque carte a le
-	     meme nombre de boutons, ils restent alignes entre colonnes quelle que
-	     soit la longueur du texte. pt-6 garantit l'ecart minimal avec le texte. -->
+
 	<ul class="mt-auto max-w-72 space-y-3 pt-6">
 		{
 			features.map((feature) => (

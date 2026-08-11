@@ -39,14 +39,11 @@ const relatedPosts = (await getCollection('blog', ({ data }) => !data.draft && d
     image: Boolean(post.data.image),
   }}
 >
-  {/* data-pagefind-body : seules les pages portant cet attribut sont indexees
-      par Pagefind (etape `pagefind --site dist` de npm run build), donc la
-      recherche du blog ne remonte que des articles. */}
+
   <div style={`--post-accent: ${accent}`} data-pagefind-body>
     <header class="border-b border-line bg-surface-alt">
       <Container class="py-14 md:py-20">
-        {/* Meme colonne centree max-w-4xl que le corps de l'article, pour que
-            titre, sous-titre et texte partagent le meme axe vertical. */}
+
         <div class="mx-auto max-w-4xl">
           <a href="/blog" class="text-sm font-medium text-[var(--post-accent)]" data-pagefind-ignore>← Retour au blog</a>
           <p class="mt-8 font-mono text-xs uppercase tracking-[0.16em] text-[var(--post-accent)]" data-pagefind-ignore>

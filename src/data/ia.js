@@ -1,5 +1,3 @@
-// Bandeau transversal "solutions IA", affiche sur les pages services.
-// Separe de la presentation pour permettre une edition CMS future.
 
 export const iaBanner = {
   eyebrow: "L'IA utile, pas l'IA gadget.",

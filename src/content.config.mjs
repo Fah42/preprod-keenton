@@ -1,7 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-// Collection blog : schema aligne sur le frontmatter defini dans CLAUDE.md
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/blog' }),
   schema: ({ image }) => z.object({
@@ -23,32 +22,15 @@ const blog = defineCollection({
       'microsoft-365',
     ]),
     tags: z.array(z.string()).default([]),
-    // Illustration locale validee et importee par Astro. Optionnelle : sans
-    // image, les gabarits gardent leur placeholder "Illustration a venir".
     image: image().optional(),
     imageAlt: z.string().optional(),
     readTime: z.number().int().positive().optional(),
-    // URL publique historique, conservée pour préparer les redirections lors
-    // de la bascule de l'ancien site WordPress vers le nouveau blog.
     legacyUrl: z.string().url().optional(),
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
 });
 
-// Collection services : donnees structurees des 7 pages categorie (JSON),
-// rendues par la route dynamique src/pages/expertises/[slug].astro. Un futur
-// CMS pourra editer ces fichiers sans toucher aux composants.
-//
-// Squelette valide par Jeremy : hero avec illustration + N sections alternees
-// visuel/texte (CategoryHero + AlternatingFeature). Une section peut fournir
-// une image reelle ; sans image, le gabarit conserve PlaceholderVisual.
-//
-// Pas de `title` ni `accentColor` ici : ces deux champs existent deja dans
-// `expertises` (src/data/site.js), source unique de verite pour tout ce qui
-// touche identite/couleur/nav -- les dupliquer ici forcait a editer 8
-// fichiers a chaque changement de palette. [slug].astro les recupere via
-// `expertises.find(e => e.slug === entry.id)`.
 const cta = z.object({ label: z.string(), href: z.string() });
 const contentColumn = z.object({ title: z.string(), items: z.array(z.string()) });
 const conceptDetail = z.object({

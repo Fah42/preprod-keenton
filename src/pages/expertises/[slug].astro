@@ -1,10 +1,4 @@
 ---
-// Route dynamique unique pour les 7 pages categorie -- LE template, pas 7
-// fichiers separes. Contenu dans src/content/services/*.json (schema dans
-// content.config.mjs). Couleur d'accent propre a chaque categorie injectee
-// en CSS custom property --cat-accent sur le wrapper de page (Tailwind 4 ne
-// detecte que des classes litterales comme text-[var(--cat-accent)], jamais
-// une classe construite dynamiquement en JS -- cf. CLAUDE.md).
 import { getCollection } from 'astro:content';
 
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -35,9 +29,6 @@ const relatedPosts = (await getCollection('blog', ({ data }) => !data.draft && d
 	.sort((a, b) => b.data.date - a.data.date)
 	.slice(0, 3);
 
-// Chaque section compatible est affichee dans ses trois presentations :
-// version sans illustration, illustration a gauche et illustration a droite.
-// Le contenu source reste strictement identique dans les trois variantes.
 const illustratedSectionTypes = new Set(['split', 'capabilities', 'mosaic']);
 const illustrationIconFor = (section) => section.icon ?? section.items.find((item) => item.icon)?.icon ?? category?.icon;
 const sectionAnchorFor = (label) => label
@@ -74,9 +65,6 @@ const standardDisplayedSections = sections.flatMap((section, index) => {
 	];
 });
 
-// Hébergement & Cloud suit une narration unique :
-// visuel gauche, section pleine largeur, visuel droite, section pleine largeur,
-// visuel gauche, section pleine largeur.
 const hebergementCloudOrder = [
 	'Nos datacenters',
 	'Instances / VPS / Machines virtuelles',
@@ -110,9 +98,6 @@ const hebergementCloudSections = [...sections]
 		};
 	});
 
-// Cybersécurité suit une composition éditoriale unique : les sections de
-// cadrage restent pleine largeur, tandis que les trois sujets opérationnels
-// alternent des illustrations réelles à gauche, à droite, puis à gauche.
 const cybersecuriteLayout = new Map([
 	['Gouvernance & conformité', { showIllustration: false, reverse: false }],
 	['Évaluation des risques', { showIllustration: true, reverse: false }],
@@ -136,9 +121,6 @@ const cybersecuriteSections = sections.map((section, index) => {
 	};
 });
 
-// Infogérance utilise une composition unique sans duplication : trois cartes
-// pour l'approche, puis Poste à gauche, Infrastructure à droite et Cloud Public
-// en pleine largeur.
 const infogeranceLayout = new Map([
 	["Notre approche de l'infogérance", { showIllustration: false, reverse: false }],
 	['Infogérance Poste', { showIllustration: true, reverse: false }],
@@ -161,9 +143,6 @@ const infogeranceSections = sections.map((section, index) => {
 	};
 });
 
-// Informatique d'entreprise utilise les variantes retenues pour chaque sujet :
-// trois sections sans illustration, Réseau avec son visuel à gauche des cartes,
-// Contrôle d'accès à gauche, puis Serveurs & virtualisation à droite.
 const informatiqueEntrepriseLayout = new Map([
 	['Connectivité Internet', { showIllustration: false, reverse: false }],
 	["Réseau d'entreprise", { showIllustration: true, reverse: false }],
@@ -205,7 +184,6 @@ const expertiseTocItems = entry.id === 'cybersecurite'
 	: [];
 ---
 
-
 <BaseLayout title={`${entry.data.seoTitle} | Keenton`} description={description}>
 	<div class:list={[
 		'expertise-page',
@@ -241,7 +219,6 @@ const expertiseTocItems = entry.id === 'cybersecurite'
 </BaseLayout>
 
 <style is:global>
-	/* Moitie du rythme initial py-16/md:py-24 : 32 px puis 48 px. */
 	.expertise-page .service-block > section {
 		padding-block: 2rem;
 	}

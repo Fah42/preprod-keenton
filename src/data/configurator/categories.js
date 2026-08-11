@@ -1,18 +1,3 @@
-// Config des briques de l'etape 2 (Dimensionnement), une entree par slug de
-// `expertises` (src/data/site.js) -- l'etape 1 du configurateur reutilise
-// directement ce tableau `expertises`, pas de duplication de contenu ici.
-//
-// Chaque brique : { id, type: 'cards'|'slider', label, param, options|range,
-// default, showIf? }. `param` est la cle utilisee dans l'URL (partage de
-// config). `showIf(answers)` cache/affiche une brique selon les reponses
-// deja donnees (ex: le choix du fournisseur cloud seulement si
-// infraType=cloud-public). Pas de prix (`price`) sur une option = brique
-// purement qualitative, utilisee dans le recap mais jamais dans
-// computeEstimate() (pricing.js).
-//
-// Pas de colocation datacenter ni de serveur dedie : offres non proposees
-// par Keenton, qui vend uniquement du VM (Nutanix) ou du Kubernetes managé
-// (en propre) et du cloud public managé (AWS/Azure/GCP/Scaleway/OVHcloud).
 
 import { PRA_OPTIONS, INFOGERANCE_OPTIONS, SAUVEGARDES_OPTIONS } from './pricing.js';
 

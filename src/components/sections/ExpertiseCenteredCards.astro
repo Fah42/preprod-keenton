@@ -1,13 +1,10 @@
 ---
-// Grille des 7 expertises. L'en-tete (H2 SEO + intro) vient de home.js
-// (`expertisesSection`) : le composant ne porte aucun texte en dur.
 import Container from '../ui/Container.astro';
 import Icon from '../ui/Icon.astro';
 import OptimizedImage from '../ui/OptimizedImage.astro';
 
 const { items = [], eyebrow, title, intro } = Astro.props;
 ---
-
 
 <section id="expertises" class="border-b border-line bg-surface">
 	<Container class="pt-12 pb-16 md:pt-14 md:pb-24">
@@ -63,7 +60,6 @@ const { items = [], eyebrow, title, intro } = Astro.props;
 		box-shadow: var(--shadow-cold);
 	}
 
-	/* La carte reste monochrome ; seule l'icone fonctionnelle porte la couleur. */
 	.expertise-card__rail {
 		background: var(--color-line);
 		transition: background 200ms ease;

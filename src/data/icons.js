@@ -1,7 +1,3 @@
-// Jeu d'icones outline du site (style ligne, inspire de la maquette).
-// Source unique des paths SVG, consommee par Icon.astro (pages statiques)
-// et Icon.vue (composants interactifs du configurateur).
-// Chaque icone est un ensemble de traits SVG en currentColor, viewBox 24x24.
 export const icons = {
 	cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
 	'cloud-download':

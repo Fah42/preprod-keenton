@@ -1,10 +1,4 @@
 ---
-// Hero des 7 pages categorie -- meme structure que PageHero.astro (texte a
-// gauche, illustration pleine hauteur a droite) mais : (1) l'eyebrow et
-// l'accent du titre utilisent --cat-accent (teinte de la categorie), pas le
-// bleu de marque global ; (2) l'illustration est un emplacement "creature"
-// a venir (PlaceholderVisual en bleed), pas une vraie image. Les CTA restent
-// sur les variantes globales du Button (chrome du site, cf. plan).
 import Container from '../ui/Container.astro';
 import OptimizedImage from '../ui/OptimizedImage.astro';
 
@@ -26,7 +20,7 @@ const heroGridClass = [
 ---
 
 <section class="relative overflow-hidden border-b border-line bg-surface">
-	{/* Meme mouvement que l'accueil, decline dans la couleur de la categorie. */}
+
 	<div
 		class="spectrum-beam pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px]"
 		style="--beam-color: var(--cat-accent)"
@@ -42,7 +36,7 @@ const heroGridClass = [
 			<h1 class="reveal reveal-1 text-4xl leading-[1.1] font-bold text-[var(--cat-accent)] md:text-[2.4rem] lg:text-[2.6rem]">
 				{eyebrow}
 			</h1>
-			{/* h2 et non h3 : la hierarchie h1 > h2 ne doit pas sauter de niveau (SEO). */}
+
 			<h2 class="reveal reveal-2 mt-5 text-2xl leading-[1.2] font-semibold text-ink md:text-3xl lg:text-[1.8rem]">
 				{title}
 				<span class="text-[var(--cat-accent)]"> {titleAccent}</span>

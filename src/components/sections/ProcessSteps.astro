@@ -1,8 +1,4 @@
 ---
-// Frise des 5 etapes de la methode. Les pastilles s'allument en cascade a
-// l'entree dans le viewport : l'etat ALLUME est l'etat CSS par defaut, un
-// script inline pose l'etat eteint avant peinture puis l'observer le retire.
-// Sans JS ou avec prefers-reduced-motion, tout est allume d'emblee.
 const { steps = [] } = Astro.props;
 ---
 
@@ -63,7 +59,6 @@ const { steps = [] } = Astro.props;
 </script>
 
 <style>
-  /* Etat par defaut : pastille allumee (supervision active). */
   .process-steps li > span {
     background: var(--color-accent);
 		color: white;

@@ -1,5 +1,4 @@
 ---
-// Carrousel de références retenu.
 import Container from '../ui/Container.astro';
 import OptimizedImage from '../ui/OptimizedImage.astro';
 
@@ -7,7 +6,6 @@ const { items = [] } = Astro.props;
 const duplicatedItems = [...items, ...items];
 ---
 
-<!-- Section blanche continue : le mouvement vient uniquement des logos. -->
 <section class="overflow-hidden border-b border-line bg-surface pt-12 pb-8 md:pt-14 md:pb-10">
   <Container>
 	<header class="mb-10 max-w-4xl md:mb-12" data-reveal>
@@ -34,7 +32,6 @@ const duplicatedItems = [...items, ...items];
 
 <style>
   .reference-marquee {
-    /* Fondu discret sur les bords du rail. */
     mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
   }
 
@@ -44,7 +41,6 @@ const duplicatedItems = [...items, ...items];
     animation: references-scroll 42s linear infinite;
   }
 
-  /* Defilement continu ; le survol met en pause pour laisser lire. */
   .reference-marquee:hover .reference-marquee__track {
     animation-play-state: paused;
   }

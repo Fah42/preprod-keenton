@@ -1,7 +1,4 @@
 ---
-// Bandeau "solutions IA" (cf. maquette ai.png) : carte bleue en degrade
-// (clair a gauche, nuit a droite), argumentaire a gauche, illustration
-// nuage-circuit + puce IA en fond au centre, citation en panneau a droite.
 import Container from '../ui/Container.astro';
 import Icon from '../ui/Icon.astro';
 import OptimizedImage from '../ui/OptimizedImage.astro';
@@ -12,8 +9,7 @@ const { eyebrow, text, items = [], cta, quote } = Astro.props;
 <div class="bg-surface pb-20 md:pb-24">
 	<Container>
 		<div class="relative overflow-hidden rounded-2xl bg-linear-to-r from-[#4180cd] via-[#2c5fb2] to-[#1f3b70] text-white">
-			<!-- Fond haute resolution issu de la maquette (ai2.png), cadre du
-			     panneau citation efface. Le degrade CSS sert de secours mobile. -->
+
 			<OptimizedImage
 				src="/images/ia-banner.webp"
 				alt=""
@@ -58,7 +54,6 @@ const { eyebrow, text, items = [], cta, quote } = Astro.props;
 					</a>
 				</div>
 
-				<!-- Colonne centrale : espace pour l'illustration en fond -->
 				<div class="hidden lg:block" aria-hidden="true"></div>
 
 				<figure class="rounded-xl border border-white/25 bg-white/10 p-6 md:p-7">

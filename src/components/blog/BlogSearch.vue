@@ -1,8 +1,4 @@
 <script setup>
-// Recherche full-text sur les articles du blog via l'index statique Pagefind,
-// genere au build (`pagefind --site dist`). L'import est resolu au runtime
-// navigateur (@vite-ignore) : en `astro dev` l'index n'existe pas, le
-// composant se masque alors de lui-meme.
 import { onMounted, ref } from 'vue';
 
 const query = ref('');
@@ -13,8 +9,6 @@ let pagefind = null;
 
 onMounted(async () => {
   try {
-		// Une variable empeche Vite de tenter de resoudre ce fichier au build :
-		// Pagefind ne le genere qu'apres la compilation d'Astro.
 		const pagefindPath = '/pagefind/pagefind.js';
 		pagefind = await import(/* @vite-ignore */ pagefindPath);
     await pagefind.init();

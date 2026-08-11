@@ -2,9 +2,9 @@
 import Icon from '../ui/Icon.vue';
 
 defineProps({
-  options: { type: Array, required: true }, // [{value, label, subtitle?, price?, icon?}]
+  options: { type: Array, required: true },
   modelValue: { type: [String, null], default: null },
-  size: { type: String, default: 'md' }, // 'md' (brique etape 2) | 'lg' (choix categorie etape 1)
+  size: { type: String, default: 'md' },
 });
 
 const emit = defineEmits(['update:modelValue']);

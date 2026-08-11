@@ -1,5 +1,4 @@
 ---
-// Variantes de mise en page conservées pour comparaison.
 import Container from '../ui/Container.astro';
 import Icon from '../ui/Icon.astro';
 
@@ -9,13 +8,11 @@ const groups = [
   { title: 'Notre Approche', items: principles.slice(3, 6) },
 ];
 const principleIcons = ['layers', 'shield-check', 'infinity', 'users', 'refresh', 'lightbulb'];
-// Variantes conservées dans le code mais masquées à la demande.
 const showPhilosophyChapters = false;
 const showPhilosophyProposal02 = false;
 const showPhilosophyProposal03 = false;
 ---
 
-<!-- Principes en chapitres typographiques -->
 {showPhilosophyChapters && (
 <section class="bg-surface py-20 md:py-28">
   <Container>
@@ -36,7 +33,6 @@ const showPhilosophyProposal03 = false;
 </section>
 )}
 
-<!-- Variante : double triptyque -->
 {showPhilosophyProposal02 && (
 <section class="bg-surface-alt py-20 md:py-28">
   <Container>
@@ -68,7 +64,6 @@ const showPhilosophyProposal03 = false;
 </section>
 )}
 
-<!-- Variante : frise sur deux lignes -->
 {showPhilosophyProposal03 && (
 <section class="bg-surface py-20 md:py-28">
   <Container>
@@ -94,7 +89,6 @@ const showPhilosophyProposal03 = false;
 </section>
 )}
 
-<!-- Principes regroupés par intention : navy abysse, champ aurora, cartes opaques -->
 <section class="relative overflow-hidden bg-linear-to-b from-footer-from to-footer-to pt-12 pb-16 text-dark-text md:pt-14 md:pb-20">
   <div class="bg-grid-dark grid-masked pointer-events-none absolute inset-0" aria-hidden="true"></div>
   <Container class="relative">

@@ -1,8 +1,4 @@
 ---
-// Hero de la page d'accueil, direction "Profondeur Aurora" : fond blanc,
-// grille technique revelee autour de l'illustration, double halo bleu/cyan,
-// H1 Poppins 700 avec accent en degrade texte, bande de reassurance posee
-// sur un filet lumineux (items `reassurance` de home.js via `highlights`).
 import Container from '../ui/Container.astro';
 import Button from '../ui/Button.astro';
 import Icon from '../ui/Icon.astro';
@@ -14,9 +10,9 @@ const { title, titleAccent, subtitle, image, primaryCta, secondaryCta, highlight
 ---
 
 <section class="relative overflow-hidden border-b border-line bg-surface">
-	{/* Filet lumineux anime : bleu Keenton vers blanc, puis retour au bleu. */}
+
 	<div class="spectrum-beam pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px]" aria-hidden="true"></div>
-	{/* Grille technique, revelee par la lumiere autour de l'illustration */}
+
 	<div
 		class="bg-grid-light pointer-events-none absolute inset-0 [mask-image:radial-gradient(52rem_38rem_at_72%_38%,black,transparent_80%)]"
 		aria-hidden="true"
@@ -37,7 +33,7 @@ const { title, titleAccent, subtitle, image, primaryCta, secondaryCta, highlight
 			</div>
 		</div>
 		<div class="relative my-3 aspect-[4/3] w-full max-w-[36rem] justify-self-center lg:w-[36rem] lg:justify-self-end">
-			{/* Double halo : bleu Keenton + pointe cyan, derriere l'illustration */}
+
 			<div
 				class="pointer-events-none absolute -inset-10"
 				style="background: radial-gradient(30rem 22rem at 50% 45%, rgb(41 170 227 / 0.07), transparent 70%), radial-gradient(18rem 14rem at 68% 28%, rgb(111 224 255 / 0.05), transparent 70%)"

@@ -37,8 +37,6 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
 	.sort((a, b) => b.data.date - a.data.date)
 	.slice(0, 3);
 
-// Blocs historiques de l'accueil conservés à la demande : passer à `true`
-// pour les réafficher sans avoir à les reconstruire.
 const showLegacyHomeBlocks = false;
 const structuredLogo = await getImage({
 	src: resolveLocalImage('/images/logo-keenton-full.png'),
@@ -47,7 +45,6 @@ const structuredLogo = await getImage({
 	quality: 90,
 });
 
-// Donnees structurees : identite de l'entreprise + FAQ (rich results Google).
 const organizationSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'ProfessionalService',
@@ -90,7 +87,6 @@ const faqSchema = {
 	<Hero {...hero} highlights={reassurance} />
 	<ExpertiseCenteredCards items={expertises} {...expertisesSection} />
 
-		{/* Blocs historiques masqués, conservés pour réactivation ultérieure. */}
 		{showLegacyHomeBlocks && <TrustBlock items={reassurance} />}
 
 		{showLegacyHomeBlocks && <StakeholderReasons {...stakeholderReasons} />}

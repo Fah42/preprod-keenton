@@ -1,8 +1,4 @@
 ---
-// Section de cartes (cf. maquette tete1.png) : titre centre a accent bleu,
-// intro optionnelle, cartes blanches bordees avec icone + titre, liste a
-// puces "›" et lien optionnel. Reutilisee sur l'accueil (piliers) et les
-// pages produit (offres) pour garder une structure commune.
 import Container from '../ui/Container.astro';
 import Icon from '../ui/Icon.astro';
 
@@ -13,8 +9,6 @@ const themes = {
 	alt: 'bg-surface-alt',
 };
 
-// 6 cartes ou plus (les 7 expertises) : 4 colonnes -> repartition 4+3, plus
-// equilibree qu'un 5+2. 5 cartes exactement : 5 colonnes. En dessous : 4.
 const gridCols = items.length >= 6 ? 'xl:grid-cols-4' : items.length >= 5 ? 'xl:grid-cols-5' : 'xl:grid-cols-4';
 ---
 

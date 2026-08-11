@@ -1,10 +1,4 @@
 ---
-// Bandeau compact "ce périmètre existe aussi en infogérance", affiché sur
-// chaque page expertise sauf /expertises/infogerance. Esthetique "ligne de
-// supervision" : point de statut anime + libelle mono entre crochets + lien.
-// La teinte est volontairement celle de la categorie infogerance (or, cf.
-// site.js), pas le --cat-accent de la page courante : le bandeau se lit
-// comme un renvoi vers l'offre infogerance, pas comme un element de la page.
 import Container from '../ui/Container.astro';
 import { expertises } from '../../data/site.js';
 
@@ -38,7 +32,6 @@ const infogerance = expertises.find((e) => e.slug === 'infogerance');
 <style>
 	.infogerance-strip__label,
 	.infogerance-strip:hover .infogerance-strip__cta {
-		/* Or assombri pour rester lisible en petit corps sur fond blanc. */
 		color: color-mix(in srgb, var(--strip-accent) 62%, var(--color-ink));
 	}
 

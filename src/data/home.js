@@ -1,8 +1,4 @@
-// Contenu editorial de la page d'accueil.
-// Modifier les textes ici ne doit jamais necessiter de toucher aux composants.
 
-// H1 de la page : porte le mot-cle principal "services informatiques pour
-// entreprises" + "infogérance" en debut de titre, lisible par un humain.
 export const hero = {
 	title: "L'informatique d'entreprise,",
 	titleAccent: "de la conception à l'infogérance.",
@@ -15,7 +11,6 @@ export const hero = {
   primaryCta: { label: 'Parler de votre projet', href: '/contact' },
 };
 
-// En-tete de la section "Nos expertises" (H2 porteur pour le SEO).
 export const expertisesSection = {
 	eyebrow: 'Nos expertises',
 	title: '7 expertises. Une vision. Un seul interlocuteur.',

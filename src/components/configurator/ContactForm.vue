@@ -17,12 +17,9 @@ const fields = reactive({
   message: '',
 });
 
-// Honeypot anti-bot : champ invisible pour un humain, souvent rempli par les
-// bots de soumission automatique. Si rempli, on affiche un faux succes sans
-// rien envoyer -- pas de dependance/captcha ajoutee pour ce besoin.
 const honeypot = ref('');
 
-const status = ref('idle'); // idle | submitting | success | error | not-configured
+const status = ref('idle');
 
 async function onSubmit() {
   if (honeypot.value) {
@@ -110,7 +107,6 @@ async function onSubmit() {
         class="w-full rounded-lg border border-line px-4 py-2.5 text-sm text-ink placeholder:text-ink-secondary focus:border-accent focus:outline-none"
       />
 
-      <!-- Honeypot : hors ecran, invisible pour un humain -->
       <div class="absolute -left-[9999px]" aria-hidden="true">
         <input v-model="honeypot" type="text" tabindex="-1" autocomplete="off" />
       </div>

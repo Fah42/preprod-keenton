@@ -33,8 +33,6 @@ const optimizedOgImage = await getImage({
 	quality: 85,
 });
 
-// URLs absolues pour canonical + Open Graph, derivees de `site` dans
-// astro.config.mjs. Sans `site` configure, ces balises sont omises.
 const canonicalUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const ogImageUrl = Astro.site ? new URL(optimizedOgImage.src, Astro.site).href : undefined;
 const articlePublishedTime = article?.datePublished?.toISOString();
@@ -130,9 +128,6 @@ const blogPostingJson = blogPostingSchema
 		{blogPostingJson && <script type="application/ld+json" set:html={blogPostingJson} />}
 		<ClientRouter fallback="swap" />
 		<script is:inline data-astro-rerun>
-			// Revelation au scroll des en-tetes de section ([data-reveal]).
-			// La classe js-reveal est posee AVANT le rendu : sans JS ou avec
-			// prefers-reduced-motion, rien n'est masque.
 			(() => {
 				if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
 				document.documentElement.classList.add('js-reveal');
